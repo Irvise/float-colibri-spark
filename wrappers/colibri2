@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Wrapper for colibri2.
+#
+# gnatprove's built-in definition invokes the plain binary with no flags
+# ("colibri2 %f"), so the solver never reports real step counts (gnatprove
+# therefore shows "1 step" for every proof). We add --show-steps so why3's
+# colibri2 driver can parse the actual steps.
+#
+# Performance flags were investigated (--learning, --linearize,
+# --lra-new-intr-dom, --egraph-merging-rounds, --lra-fourier,
+# --try-disprove-forall-using-domain) but none improved proving on the
+# float benchmark; --lra-fourier and --external-simplex z3 made it worse.
+# Only --show-steps is injected here (it is purely additive).
+#
+# The real binary must be reachable via COLIBRI2_BIN (default $HOME/bin/colibri2).
+COLIBRI2_BIN="${COLIBRI2_BIN:-$HOME/bin/colibri2}"
+exec "$COLIBRI2_BIN" --show-steps "$@"

@@ -1,0 +1,9 @@
+project Float_Bench is
+   for Source_Dirs use ("src");
+   for Object_Dir use "obj";
+   for Create_Missing_Dirs use "True";
+   for Main use ("main.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use ("-gnatwa", "-gnatwX", "-gnata");
+   end Compiler;
+end Float_Bench;

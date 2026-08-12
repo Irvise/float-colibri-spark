@@ -1,0 +1,9 @@
+prover=colibri
+exit=0
+proved=188
+unproved=44
+counterexamples=10
+vc_proved_by_prover=271
+max_steps=4695
+wall_time=0:49.74
+memory_kb=317096

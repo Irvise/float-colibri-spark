@@ -1,0 +1,818 @@
+Phase 1 of 3: generation of data representation information ...
+Phase 2 of 3: generation of Global contracts ...
+Phase 3 of 3: flow analysis and proof ...
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:9:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bench.adb:10:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 76 steps)
+--> float_bench.adb:10:18
+
+ info: assertion proved (Z3: 1 VC in max 0.2 seconds and 303 steps)
+--> float_bench.adb:11:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.7 seconds and 2391 steps)
+--> float_bench.adb:12:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.4 seconds and 476 steps)
+--> float_bench.adb:12:18
+
+ info: assertion proved (Z3: 1 VC in max 0.5 seconds and 1022 steps)
+--> float_bench.adb:13:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:19:22
+
+ info: assertion proved (Z3: 2 VC in max 0.1 seconds and 1 step)
+--> float_bench.adb:21:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bench.adb:22:14
+
+ info: assertion proved (Z3: 2 VC in max 0.2 seconds and 691 steps)
+--> float_bench.adb:23:22
+
+ info: float overflow check proved (Trivial)
+--> float_bench.adb:24:16
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:24:16
+
+ medium: loop invariant might fail in first iteration, cannot prove S <= Float (I - 1) + 1.0
+--> float_bench.adb:32:51
+   32 |             pragma Loop_Invariant (S >= 0.0 and then S <= Float (I - 1) + 1.0);
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~
+      + provers gave up before completing the proof
+
+ medium: loop invariant might not be preserved by an arbitrary iteration, cannot prove S <= Float (I - 1) + 1.0
+--> float_bench.adb:32:51
+   32 |             pragma Loop_Invariant (S >= 0.0 and then S <= Float (I - 1) + 1.0);
+      |                                                      ^~~~~~~~~~~~~~~~~~~~~~~~
+      + provers gave up before completing the proof
+
+ info: range check proved (Trivial)
+--> float_bench.adb:32:65
+
+ info: float overflow check proved (Trivial)
+--> float_bench.adb:32:70
+
+ info: float overflow check proved (Z3: 1 VC in max 1.9 seconds and 4715 steps)
+--> float_bench.adb:33:17
+
+ info: float overflow check proved (Z3: 1 VC in max 1.0 seconds and 1952 steps)
+--> float_bench.adb:33:21
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:41:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.8 seconds and 958 steps)
+--> float_bench.adb:41:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 192 steps)
+--> float_bench.adb:47:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:53:20
+
+ info: float overflow check proved (Trivial)
+--> float_bench.adb:59:16
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bench.adb:59:16
+
+ info: implicit aspect Always_Terminates on "Horner" has been proved, subprogram will terminate
+--> float_bench.ads:8:13
+
+ info: postcondition proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bench.ads:12:14
+
+ info: implicit aspect Always_Terminates on "Mean" has been proved, subprogram will terminate
+--> float_bench.ads:16:13
+
+ info: postcondition proved (Z3: 2 VC in max 2.9 seconds and 5468 steps)
+--> float_bench.ads:18:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 303 steps)
+--> float_bench.ads:18:31
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 345 steps)
+--> float_bench.ads:18:63
+
+ info: implicit aspect Always_Terminates on "Sum_Squares" has been proved, subprogram will terminate
+--> float_bench.ads:23:13
+
+ medium: postcondition might fail, cannot prove Sum_Squares'Result <= 11.0
+--> float_bench.ads:25:49
+   25 |         Post => Sum_Squares'Result >= 0.0 and then Sum_Squares'Result <= 11.0;
+      |                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Normalized" has been proved, subprogram will terminate
+--> float_bench.ads:28:13
+
+ info: postcondition proved (Z3: 2 VC in max 0.9 seconds and 1458 steps)
+--> float_bench.ads:31:14
+
+ info: implicit aspect Always_Terminates on "Product" has been proved, subprogram will terminate
+--> float_bench.ads:35:13
+
+ info: postcondition proved (Z3: 2 VC in max 0.3 seconds and 775 steps)
+--> float_bench.ads:38:14
+
+ info: implicit aspect Always_Terminates on "Distance" has been proved, subprogram will terminate
+--> float_bench.ads:41:13
+
+ info: postcondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> float_bench.ads:44:14
+
+ info: implicit aspect Always_Terminates on "Small_Positive" has been proved, subprogram will terminate
+--> float_bench.ads:48:13
+
+ info: postcondition proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bench.ads:50:14
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.adb:7:17
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.adb:7:22
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.adb:12:17
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 1 step)
+--> float_bugs.adb:12:17
+
+ info: float overflow check proved (Z3: 1 VC in max 1.1 seconds and 1901 steps)
+--> float_bugs.adb:12:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.adb:17:17
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.adb:17:22
+
+ high: float overflow check might fail
+--> float_bugs.adb:22:16
+   22 |          return A + B;
+      |                 ~~^~~
+      + e.g. when A = 3.1901472E+38
+      and B = 3.1901470E+38
+      + reason for check: result of floating-point addition must be bounded
+      + provers gave up before completing the proof
+
+ high: float overflow check might fail
+--> float_bugs.adb:27:16
+   27 |          return X * X;
+      |                 ~~^~~
+      + e.g. when X = 6.9779327E+19
+      + reason for check: result of floating-point multiplication must be bounded
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Associativity" has been proved, subprogram will terminate
+--> float_bugs.ads:9:13
+
+ high: postcondition might fail
+--> float_bugs.ads:12:14
+   12 |         Post => Bug_Associativity'Result = X + (Y + Z);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Associativity'Result = 7.5231890E-37
+      and X = 2.5769879E-42
+      and Y = 7.5231634E-37
+      and Z = 4.4841551E-44
+      + provers gave up before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bugs.ads:12:43
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_bugs.ads:12:48
+
+ info: implicit aspect Always_Terminates on "Bug_Roundtrip" has been proved, subprogram will terminate
+--> float_bugs.ads:15:13
+
+ high: postcondition might fail
+--> float_bugs.ads:17:14
+   17 |         Post => Bug_Roundtrip'Result = X;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Roundtrip'Result = 1.5999998E+1
+      and X = 1.5999999E+1
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Cancellation" has been proved, subprogram will terminate
+--> float_bugs.ads:21:13
+
+ high: postcondition might fail
+--> float_bugs.ads:23:14
+   23 |         Post => Bug_Cancellation'Result = X;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Cancellation'Result = 0.0
+      and X = 4.0
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Overflow_Sum" has been proved, subprogram will terminate
+--> float_bugs.ads:27:13
+
+ info: postcondition proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.ads:29:14
+
+ info: implicit aspect Always_Terminates on "Bug_Overflow_Square" has been proved, subprogram will terminate
+--> float_bugs.ads:33:13
+
+ info: postcondition proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_bugs.ads:35:14
+ high: float overflow check might fail
+--> float_real_bugs.adb:7:16
+    7 |          return A + B;
+      |                 ~~^~~
+      + e.g. when A = -1.7976931349E+308
+      and B = -6.4365849982E+293
+      + reason for check: result of floating-point addition must be bounded
+      + possible fix: subprogram at float_real_bugs.ads:9 should mention A and B in a precondition
+      --> float_real_bugs.ads:9:04
+    9 |       function Bug_Classic_Double (A, B : Long_Float) return Long_Float with
+      |       ^
+      + provers gave up before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_real_bugs.adb:13:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_real_bugs.adb:14:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_real_bugs.adb:15:14
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_real_bugs.adb:21:17
+
+ info: float overflow check proved (Z3: 1 VC in max 0.3 seconds and 383 steps)
+--> float_real_bugs.adb:21:22
+
+ high: range check might fail, cannot prove upper bound for X
+--> float_real_bugs.adb:26:29
+   26 |          return Short_Integer (X);
+      |                                ^
+      + e.g. when X = 3.2768000E+4
+      + reason for check: value must be convertible to the target type of the conversion
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Classic_Double" has been proved, subprogram will terminate
+--> float_real_bugs.ads:9:13
+
+ high: postcondition might fail
+--> float_real_bugs.ads:10:14
+   10 |         Post => Bug_Classic_Double'Result = 0.3;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Classic_Double'Result = 6.0000000000E-1
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Price_Total" has been proved, subprogram will terminate
+--> float_real_bugs.ads:15:13
+
+ high: postcondition might fail
+--> float_real_bugs.ads:16:14
+   16 |         Post => Bug_Price_Total'Result = 0.6;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Price_Total'Result = 6.0000000000E-1
+      + provers gave up before completing the proof
+
+ info: implicit aspect Always_Terminates on "Bug_Mult_Assoc" has been proved, subprogram will terminate
+--> float_real_bugs.ads:20:13
+
+ high: postcondition might fail
+--> float_real_bugs.ads:23:14
+   23 |         Post => Bug_Mult_Assoc'Result = X * (Y * Z);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Bug_Mult_Assoc'Result = 6.0307125E+1
+      and X = 4.4384885E+0
+      and Y = 1.8769562E+0
+      and Z = 7.2390132E+0
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.8 seconds and 2543 steps)
+--> float_real_bugs.ads:23:40
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_real_bugs.ads:23:45
+
+ info: implicit aspect Always_Terminates on "Bug_Conversion" has been proved, subprogram will terminate
+--> float_real_bugs.ads:28:13
+
+ info: postcondition proved (Z3: 1 VC in max 2.8 seconds and 916 steps)
+--> float_real_bugs.ads:30:14
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_curves.adb:7:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.3 seconds and 602 steps)
+--> float_curves.adb:7:20
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_curves.adb:7:24
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_curves.adb:11:33
+
+ info: float overflow check proved (Z3: 1 VC in max 1.6 seconds and 3506 steps)
+--> float_curves.adb:13:16
+
+ info: float overflow check proved (Z3: 1 VC in max 2.3 seconds and 5489 steps)
+--> float_curves.adb:13:20
+
+ info: float overflow check proved (Z3: 1 VC in max 4.8 seconds and 15406 steps)
+--> float_curves.adb:13:24
+
+ medium: float overflow check might fail
+--> float_curves.adb:14:14
+   13 |          return U * U * U * P0
+      |                 ~~~~~~~~~~~~~~
+   14 |                 + 3.0 * U * U * T * P1
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+      + reason for check: result of floating-point addition must be bounded
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_curves.adb:14:20
+
+ info: float overflow check proved (Z3: 1 VC in max 1.3 seconds and 3224 steps)
+--> float_curves.adb:14:24
+
+ info: float overflow check proved (Z3: 1 VC in max 1.8 seconds and 4995 steps)
+--> float_curves.adb:14:28
+
+ info: float overflow check proved (Z3: 1 VC in max 10.2 seconds and 35125 steps)
+--> float_curves.adb:14:32
+
+ medium: float overflow check might fail
+--> float_curves.adb:15:14
+   13 |          return U * U * U * P0
+      |                 ~~~~~~~~~~~~~~
+      :
+   15 |                 + 3.0 * U * T * T * P2
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+      + reason for check: result of floating-point addition must be bounded
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 1 step)
+--> float_curves.adb:15:20
+
+ info: float overflow check proved (Z3: 1 VC in max 0.9 seconds and 2349 steps)
+--> float_curves.adb:15:24
+
+ info: float overflow check proved (Z3: 1 VC in max 3.4 seconds and 11509 steps)
+--> float_curves.adb:15:28
+
+ info: float overflow check proved (Z3: 1 VC in max 5.1 seconds and 17019 steps)
+--> float_curves.adb:15:32
+
+ medium: float overflow check might fail
+--> float_curves.adb:16:14
+   13 |          return U * U * U * P0
+      |                 ~~~~~~~~~~~~~~
+      :
+   16 |                 + T * T * T * P3;
+      |                 ^~~~~~~~~~~~~~~~
+      + reason for check: result of floating-point addition must be bounded
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_curves.adb:16:18
+
+ info: float overflow check proved (Z3: 1 VC in max 0.4 seconds and 943 steps)
+--> float_curves.adb:16:22
+
+ info: float overflow check proved (Z3: 1 VC in max 1.1 seconds and 3964 steps)
+--> float_curves.adb:16:26
+
+ info: implicit aspect Always_Terminates on "Norm2" has been proved, subprogram will terminate
+--> float_curves.ads:8:13
+
+ info: postcondition proved (Z3: 2 VC in max 0.5 seconds and 1517 steps)
+--> float_curves.ads:10:14
+
+ info: implicit aspect Always_Terminates on "Cubic_Bezier" has been proved, subprogram will terminate
+--> float_curves.ads:16:13
+
+ high: postcondition might fail, cannot prove Cubic_Bezier'Result <= 1.0
+--> float_curves.ads:22:50
+   22 |         Post => Cubic_Bezier'Result >= 0.0 and then Cubic_Bezier'Result <= 1.0;
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      + e.g. when Cubic_Bezier'Result = 1.0000001E+0
+      + provers reached time limit before completing the proof
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:7:18
+
+ info: float overflow check proved (Z3: 1 VC in max 0.3 seconds and 550 steps)
+--> float_hard.adb:7:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:7:29
+
+ info: division check proved (Z3: 1 VC in max 1.9 seconds and 2422 steps)
+--> float_hard.adb:12:18
+
+ info: float overflow check proved (Z3: 1 VC in max 3.2 seconds and 4334 steps)
+--> float_hard.adb:12:18
+
+ info: division check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_hard.adb:12:25
+
+ info: float overflow check proved (Z3: 1 VC in max 1.8 seconds and 2190 steps)
+--> float_hard.adb:12:25
+
+ info: float overflow check proved (Z3: 1 VC in max 1.9 seconds and 2243 steps)
+--> float_hard.adb:12:29
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:12:35
+
+ info: float overflow check proved (Z3: 1 VC in max 1.0 seconds and 1183 steps)
+--> float_hard.adb:12:35
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:17:16
+
+ info: float overflow check proved (Z3: 1 VC in max 1.2 seconds and 1955 steps)
+--> float_hard.adb:17:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:17:21
+
+ info: float overflow check proved (Z3: 1 VC in max 0.2 seconds and 5 steps)
+--> float_hard.adb:22:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:22:21
+
+ info: float overflow check proved (Trivial)
+--> float_hard.adb:22:26
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:22:26
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_hard.adb:27:16
+
+ info: float overflow check proved (Z3: 1 VC in max 0.3 seconds and 963 steps)
+--> float_hard.adb:27:20
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.adb:27:24
+
+ info: implicit aspect Always_Terminates on "Logistic" has been proved, subprogram will terminate
+--> float_hard.ads:8:13
+
+ info: postcondition proved (Z3: 2 VC in max 0.3 seconds and 1053 steps)
+--> float_hard.ads:10:14
+
+ info: implicit aspect Always_Terminates on "Harmonic_Mean" has been proved, subprogram will terminate
+--> float_hard.ads:14:13
+
+ info: postcondition proved (Z3: 2 VC in max 6.7 seconds and 17845 steps)
+--> float_hard.ads:16:14
+
+ info: implicit aspect Always_Terminates on "Fraction" has been proved, subprogram will terminate
+--> float_hard.ads:20:13
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.ads:22:25
+
+ info: postcondition proved (Z3: 2 VC in max 2.4 seconds and 5977 steps)
+--> float_hard.ads:23:14
+
+ info: implicit aspect Always_Terminates on "Stable_Mean" has been proved, subprogram will terminate
+--> float_hard.ads:29:13
+
+ medium: postcondition might fail
+--> float_hard.ads:31:14
+   31 |         Post => abs (Stable_Mean'Result - (A + B) / 2.0) <= 1.0e-2;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.4 seconds and 848 steps)
+--> float_hard.ads:31:38
+
+ info: float overflow check proved (Z3: 1 VC in max 0.1 seconds and 1 step)
+--> float_hard.ads:31:43
+
+ info: float overflow check proved (Trivial)
+--> float_hard.ads:31:48
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.ads:31:48
+
+ info: implicit aspect Always_Terminates on "Sq_Diff" has been proved, subprogram will terminate
+--> float_hard.ads:36:13
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_hard.ads:38:30
+
+ info: postcondition proved (Z3: 1 VC in max 20.1 seconds and 91210 steps)
+--> float_hard.ads:39:14
+ info: loop invariant initialization proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:9:33
+
+ medium: loop invariant might not be preserved by an arbitrary iteration, cannot prove M >= 0.0
+--> float_algorithms.adb:9:33
+    9 |             pragma Loop_Invariant (M >= 0.0 and then M <= 100.0);
+      |                                    ^~~~~~~~
+      + provers reached time limit before completing the proof
+
+ medium: float overflow check might fail
+--> float_algorithms.adb:10:17
+   10 |             M := M + (Xs (I) - M) / Float (I);
+      |                  ~~^~~~~~~~~~~~~~~~~~~~~~~~~
+      + reason for check: result of floating-point addition must be bounded
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.5 seconds and 1218 steps)
+--> float_algorithms.adb:10:27
+
+ info: float overflow check proved (Trivial)
+--> float_algorithms.adb:10:32
+
+ medium: divide by zero might fail
+--> float_algorithms.adb:10:32
+   10 |             M := M + (Xs (I) - M) / Float (I);
+      |                      ~~~~~~~~~~~~~^~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: range check proved (Trivial)
+--> float_algorithms.adb:10:41
+
+ medium: loop invariant might fail in first iteration, cannot prove S >= -Float (I - 1)
+--> float_algorithms.adb:19:33
+   19 |             pragma Loop_Invariant (S >= -Float (I - 1) and then S <= Float (I - 1));
+      |                                    ^~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ medium: loop invariant might not be preserved by an arbitrary iteration, cannot prove S >= -Float (I - 1)
+--> float_algorithms.adb:19:33
+   19 |             pragma Loop_Invariant (S >= -Float (I - 1) and then S <= Float (I - 1));
+      |                                    ^~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: range check proved (Trivial)
+--> float_algorithms.adb:19:48
+
+ info: range check proved (Trivial)
+--> float_algorithms.adb:19:76
+
+ info: float overflow check proved (Z3: 1 VC in max 12.8 seconds and 32731 steps)
+--> float_algorithms.adb:20:17
+
+ info: float overflow check proved (Z3: 1 VC in max 4.2 seconds and 11382 steps)
+--> float_algorithms.adb:20:25
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:26:23
+
+ info: float overflow check proved (Trivial)
+--> float_algorithms.adb:26:30
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:26:30
+
+ info: loop invariant initialization proved (Z3: 2 VC in max 0.3 seconds and 487 steps)
+--> float_algorithms.adb:29:33
+
+ medium: loop invariant might not be preserved by an arbitrary iteration, cannot prove G >= 1.0
+--> float_algorithms.adb:29:33
+   29 |             pragma Loop_Invariant (G >= 1.0 and then G <= X + 1.0);
+      |                                    ^~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:29:58
+
+ info: float overflow check proved (Z3: 1 VC in max 1.2 seconds and 3478 steps)
+--> float_algorithms.adb:30:18
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:30:22
+
+ info: float overflow check proved (Z3: 1 VC in max 0.8 seconds and 3311 steps)
+--> float_algorithms.adb:30:22
+
+ info: float overflow check proved (Trivial)
+--> float_algorithms.adb:30:27
+
+ info: division check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.adb:30:27
+
+ info: implicit aspect Always_Terminates on "Online_Mean" has been proved, subprogram will terminate
+--> float_algorithms.ads:10:13
+
+ medium: postcondition might fail, cannot prove Online_Mean'Result >= 0.0
+--> float_algorithms.ads:12:14
+   12 |         Post => Online_Mean'Result >= 0.0 and then Online_Mean'Result <= 100.0;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: implicit aspect Always_Terminates on "Dot_Product" has been proved, subprogram will terminate
+--> float_algorithms.ads:16:13
+
+ medium: postcondition might fail, cannot prove Dot_Product'Result >= -4.0
+--> float_algorithms.ads:20:14
+   20 |         Post => Dot_Product'Result >= -4.0 and then Dot_Product'Result <= 4.0;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: implicit aspect Always_Terminates on "Newton_Sqrt" has been proved, subprogram will terminate
+--> float_algorithms.ads:25:13
+
+ medium: postcondition might fail, cannot prove Newton_Sqrt'Result >= 1.0
+--> float_algorithms.ads:27:14
+   27 |         Post => Newton_Sqrt'Result >= 1.0 and then Newton_Sqrt'Result <= X + 1.0;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> float_algorithms.ads:27:73
+ info: precondition proved (Z3: 8 VC in max 0.0 seconds and 1 step)
+--> main.adb:11:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:11:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:12:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:12:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:12:56
+
+ info: precondition proved (Z3: 3 VC in max 0.0 seconds and 1 step)
+--> main.adb:13:19
+
+ info: precondition proved (Z3: 3 VC in max 0.0 seconds and 1 step)
+--> main.adb:13:56
+
+ medium: assertion might fail, cannot prove Sum_Squares (0.5, 5) <= 6.0
+--> main.adb:13:56
+   13 |       pragma Assert (Sum_Squares (0.5, 5) >= 0.0 and then Sum_Squares (0.5, 5) <= 6.0);
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      + provers reached time limit before completing the proof
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:14:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:14:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:15:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:15:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:16:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:16:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:17:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:17:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:19:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:19:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:19:50
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:20:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:20:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:20:60
+
+ info: precondition proved (Z3: 5 VC in max 0.0 seconds and 1 step)
+--> main.adb:21:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:21:19
+
+ info: precondition proved (Z3: 5 VC in max 0.0 seconds and 1 step)
+--> main.adb:21:57
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:22:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:22:24
+
+ info: float overflow check proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:22:52
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:23:19
+
+ info: precondition proved (Z3: 5 VC in max 0.0 seconds and 1 step)
+--> main.adb:23:24
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:25:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:25:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:25:53
+
+ info: precondition proved (Z3: 10 VC in max 0.0 seconds and 1 step)
+--> main.adb:26:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:26:19
+
+ info: precondition proved (Z3: 10 VC in max 0.0 seconds and 1 step)
+--> main.adb:27:28
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:29:19
+
+ info: assertion proved (Z3: 2 VC in max 0.4 seconds and 791 steps)
+--> main.adb:29:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:30:28
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:31:19
+
+ info: assertion proved (Z3: 2 VC in max 0.4 seconds and 871 steps)
+--> main.adb:31:19
+
+ info: precondition proved (Z3: 4 VC in max 0.1 seconds and 1 step)
+--> main.adb:32:28
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:33:19
+
+ info: assertion proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:33:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:33:53
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:35:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:36:19
+
+ info: precondition proved (Z3: 6 VC in max 0.0 seconds and 1 step)
+--> main.adb:37:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:37:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:38:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:38:19
+
+ info: precondition proved (Z3: 6 VC in max 0.0 seconds and 1 step)
+--> main.adb:40:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:40:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:41:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:41:19
+
+ info: precondition proved (Z3: 4 VC in max 0.0 seconds and 1 step)
+--> main.adb:42:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:42:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:43:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:43:19
+
+ info: precondition proved (Z3: 2 VC in max 0.0 seconds and 1 step)
+--> main.adb:44:19
+
+ info: assertion proved (Z3: 1 VC in max 0.0 seconds and 1 step)
+--> main.adb:44:19
+Summary logged in /home/fernando/Dirt/colibri2-test/bench/obj/gnatprove/gnatprove.out

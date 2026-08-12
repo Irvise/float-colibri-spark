@@ -1,0 +1,9 @@
+prover=cvc5
+exit=0
+proved=218
+unproved=14
+counterexamples=11
+vc_proved_by_prover=1214
+max_steps=17485
+wall_time=0:45.14
+memory_kb=186124

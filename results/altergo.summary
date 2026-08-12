@@ -1,0 +1,9 @@
+prover=altergo
+exit=0
+proved=183
+unproved=49
+counterexamples=9
+vc_proved_by_prover=259
+max_steps=288513
+wall_time=2:35.83
+memory_kb=212972

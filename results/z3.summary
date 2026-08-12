@@ -1,0 +1,9 @@
+prover=z3
+exit=0
+proved=204
+unproved=28
+counterexamples=11
+vc_proved_by_prover=789
+max_steps=91210
+wall_time=1:22.49
+memory_kb=189496

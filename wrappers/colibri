@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Wrapper for colibri v1.
+#
+# gnatprove's built-in definition invokes "colibri --memlimit %m %f" with no
+# extra flags, so colibri never reports real step counts (gnatprove therefore
+# shows "1 step" for every proof). We add --get-steps so why3's colibri driver
+# can parse the actual steps ("Steps : N").
+#
+# --external-simplex z3 was investigated (delegates QF_LRA to Z3) but it made
+# proofs dramatically slower (0.4 s -> timeout), so it is NOT used.
+#
+# The real binary lives in the bundle directory (COLIBRI1_BIN).
+COLIBRI1_BIN="${COLIBRI1_BIN:-$HOME/bin/colibri-2026.06-v7/colibri}"
+exec "$COLIBRI1_BIN" --get-steps "$@"
